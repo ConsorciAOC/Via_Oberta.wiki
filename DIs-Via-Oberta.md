@@ -3,6 +3,6 @@
 
 - [[DIs Via Oberta]]
 - [[Via_oberta_INE]]
-- [[Via-Oberta-IGAE]]
-- [[Via-Oberta-MUFACE]]
-- [[Via-Oberta-REGISTRE_ENTITATS]]
+- [[Via_Oberta-IGAE]]
+- [[Via_Oberta-MUFACE]]
+- [[Via_Oberta-REGISTRE_ENTITATS]]
