@@ -3,6 +3,7 @@
 - [Via_Oberta-ANTECEDENTS_PENALS](https://github.com/ConsorciAOC/VO-ANTECEDENTS_PENALS)
 - [Via_Oberta-CADASTRE](https://github.com/ConsorciAOC/VO-CADASTRE)
 - [Via_Oberta-DGP](https://github.com/ConsorciAOC/VO-DGP)
+- [Via_Oberta_DGP_RESIDENCIA](https://github.com/ConsorciAOC/VO_DGP_RESIDENCIA)
 - [Via_Oberta-DGT](https://github.com/ConsorciAOC/VO-DGT)
 - [Via_Oberta-DGT-ATMV](https://github.com/ConsorciAOC/VO-DGT-ATMV)
 - [Via_Oberta-GRAU_DISCAPACITAT_CCAA](https://github.com/ConsorciAOC/VO-GRAU_DISCAPACITAT_CCAA)
@@ -13,7 +14,6 @@
 - [Via_Oberta-TGSS](https://github.com/ConsorciAOC/VO-TGSS)
 - [Via_Oberta-TGSS_VIDA_LABORAL](https://github.com/ConsorciAOC/VO-TGSS_VIDA_LABORAL)
 - [Via_Oberta-TITULACIONS](https://github.com/ConsorciAOC/VO-TITULACIONS)
-- [Via_Oberta_DGP_RESIDENCIA](https://github.com/ConsorciAOC/VO_DGP_RESIDENCIA)
 
 ---
 
