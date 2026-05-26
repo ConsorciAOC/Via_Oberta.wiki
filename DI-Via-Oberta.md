@@ -17,17 +17,17 @@
 
 * [Via_Oberta-AEAT](https://github.com/ConsorciAOC/VO-AEAT)
 
-* [Via_Oberta-CERTIFICAT_CATALA](https://github.com/ConsorciAOC/VO-CERTIFICAT_CATALA)
+* [Via_Oberta-CERTIFICAT_CATALA](https://github.com/ConsorciAOC/VO-CERTIFICAT_CATALA/wiki/Document-d'integraci%C3%B3)
 
 * [Via_Oberta-DGT-ATMV](https://github.com/ConsorciAOC/VO-DGT-ATMV)
 
-* [Via_Oberta-INSS](https://github.com/ConsorciAOC/VO-INSS)
+* [Via_Oberta-INSS](https://github.com/ConsorciAOC/VO-INSS/wiki/Document-d'integraci%C3%B3)
 
-* [Via_Oberta-ANTECEDENTS_PENALS](https://github.com/ConsorciAOC/VO-ANTECEDENTS_PENALS)
+* [Via_Oberta-ANTECEDENTS_PENALS](https://github.com/ConsorciAOC/VO-ANTECEDENTS_PENALS/wiki/Document-d'integraci%C3%B3)
 
-* [Via_Oberta-BDSEU](https://github.com/ConsorciAOC/VO-BDSEU)
+* [Via_Oberta-BDSEU](https://github.com/ConsorciAOC/VO-BDSEU/wiki/Document-d'integraci%C3%B3)
 
-* [Via_Oberta-GRAU_DISCAPACITAT_CCAA](https://github.com/ConsorciAOC/VO-GRAU_DISCAPACITAT_CCAA)
+* [Via_Oberta-GRAU_DISCAPACITAT_CCAA](https://github.com/ConsorciAOC/VO-GRAU_DISCAPACITAT_CCAA/wiki/Document-d'integraci%C3%B3)
 
 * [Via_Oberta-DGP](https://github.com/ConsorciAOC/VO-DGP)
 
@@ -39,9 +39,9 @@
 
 * [Via_Oberta-PODERS_NOTARIALS](https://github.com/ConsorciAOC/VO-PODERS_NOTARIALS)
 
-* [Via_Oberta-TGSS_VIDA_LABORAL](https://github.com/ConsorciAOC/VO-TGSS_VIDA_LABORAL)
+* [Via_Oberta-TGSS_VIDA_LABORAL](https://github.com/ConsorciAOC/VO-TGSS_VIDA_LABORAL/wiki/Document-d'integraci%C3%B3)
 
-* [Via_Oberta-DGT](https://github.com/ConsorciAOC/VO-DGT)
+* [Via_Oberta-DGT](https://github.com/ConsorciAOC/VO-DGT/wiki/Document-d'integraci%C3%B3)
 
 * [Via_Oberta-GRAU_DISCAPACITAT](https://github.com/ConsorciAOC/VO-GRAU_DISCAPACITAT)
 
