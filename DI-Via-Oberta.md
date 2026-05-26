@@ -26,6 +26,8 @@
 - [Via_Oberta-RCA](https://github.com/ConsorciAOC/VO-RCA)
 - [Via_Oberta-RGC](https://github.com/ConsorciAOC/VO-RGC)
 - [Via_Oberta-Registre-de-Parelles-Estables](https://github.com/ConsorciAOC/VO-Registre-de-Parelles-Estables)
+- [Via_Oberta-SCT-DENUNCIES](https://github.com/ConsorciAOC/SCT-DENUNCIES)
+- [Via_Oberta-SCT-DEV](https://github.com/ConsorciAOC/SCT-DEV)
 - [Via_Oberta-SOC](https://github.com/ConsorciAOC/VO-SOC)
 - [Via_Oberta-TFN](https://github.com/ConsorciAOC/VO-TFN)
 - [Via_Oberta-TFM](https://github.com/ConsorciAOC/VO-TFM)
