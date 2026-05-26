@@ -38,3 +38,10 @@
 - [Via_Oberta-CORPME-REGISTRE_PROPIETAT](https://github.com/ConsorciAOC/VO-CORPME-REGISTRE_PROPIETAT)
 - [Via_Oberta-DCOC](https://github.com/ConsorciAOC/VO-DCOC)
 - [Via_Oberta-DCOC-Emissors](https://github.com/ConsorciAOC/VO-DCOC-Emissors)
+
+---
+
+## 4. Àmbit de l'Administració local
+
+- [Via_Oberta-PADRO](https://github.com/ConsorciAOC/PADRO)
+- [Via_Oberta-PADRO_HISTORIC](https://github.com/ConsorciAOC/PADRO_HISTORIC)
