@@ -11,7 +11,7 @@
 - [Via_Oberta-GRAU_DISCAPACITAT_CCAA](https://github.com/ConsorciAOC/VO-GRAU_DISCAPACITAT_CCAA)
 - [Via_Oberta-IGAE](https://github.com/ConsorciAOC/Via_Oberta-IGAE/wiki/Document-d'integraci%C3%B3)
 - [Via_Oberta-INE](https://github.com/ConsorciAOC/Via_Oberta_INE/wiki/Document-d'integraci%C3%B3)
-- [Via_Oberta-INSS](https://github.com/ConsorciAOC/VO-INSS)
+- [Via_Oberta-INSS](https://github.com/ConsorciAOC/VO-INSS/wiki/Document-d'integraci%C3%B3)
 - [Via_Oberta-MUFACE](https://github.com/ConsorciAOC/Via_Oberta-MUFACE/wiki/Document-d'integraci%C3%B3)
 - [Via_Oberta-PODERS_NOTARIALS](https://github.com/ConsorciAOC/VO-PODERS_NOTARIALS)
 - [Via_Oberta-REGISTRE_CIVIL_DICIREG](https://github.com/ConsorciAOC/Via_Oberta_Registre-Civil-DICIREG/wiki/Document-d'integraci%C3%B3)
